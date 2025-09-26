@@ -1,0 +1,2 @@
+# gojoread
+a speed reader
